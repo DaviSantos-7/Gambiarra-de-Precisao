@@ -154,7 +154,7 @@ docs/
 
 - Arquitetura geral: ____________________
 - Projeto mecânico: ____________________
-- Diagrama elétrico: ____________________
+- Diagrama elétrico:(https://u.easyeda.com/join?type=project&key=e7620001347fd4d8e738d9c9beec880d&inviter=182e9372f1b24b3597dec516159d0122)
 - Documentação do software: ____________________
 - Lista de materiais: ____________________
 - Registros de testes: ____________________
