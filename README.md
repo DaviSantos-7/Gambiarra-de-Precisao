@@ -109,8 +109,8 @@ Atualizar esta seção ao longo do projeto.
 - [x] Integração mecânica
 - [x] Integração eletroeletrônica
 - [x] Teste do veículo em movimento
-- [ ] Integração da câmera
-- [ ] Configuração definitiva do sistema de baterias 
+- [x] Integração da câmera
+- [x] Configuração definitiva do sistema de baterias 
 - [ ] Comunicação com o sistema da organização
 - [ ] Outros: ____________________
 
