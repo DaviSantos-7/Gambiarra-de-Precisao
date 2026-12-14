@@ -41,8 +41,6 @@ O veículo utiliza uma arquitetura de tração baseada em dois motores CC com ac
 
 - **Estratégia de alimentação:** bateria utilizada para alimentação dos sistemas;
 
-- **Sensores adicionais:** conforme necessidade do projeto;
-
 - **Comunicação:** comunicação sem fio com o sistema de controle da organização;
 
 - **Recursos de automação:** controle eletrônico dos motores e processamento dos comandos pelo ESP32.
@@ -111,7 +109,7 @@ Atualizar esta seção ao longo do projeto.
 - [x] Teste do veículo em movimento
 - [x] Integração da câmera
 - [x] Configuração definitiva do sistema de baterias 
-- [ ] Comunicação com o sistema da organização
+- [x] Comunicação com o sistema da organização
 - [ ] Outros: ____________________
 
 ### Em desenvolvimento:
