@@ -44,8 +44,8 @@ const float GANHO_VOLANTE = 5.0f;  // volante chega ao comando maximo em +0.14 o
 const float DZ_DIRECAO_LIGA = 0.04f;
 const float DZ_DIRECAO_DESLIGA = 0.025f;
 const float EXPO_DIRECAO = 1.4f;
-const int PWM_DIRECAO_MIN = 200;  // direcao sempre em PWM maximo
-const int PWM_DIRECAO_MAX = 200;
+const int PWM_DIRECAO_MIN = 240;  // direcao sempre em PWM maximo
+const int PWM_DIRECAO_MAX = 240;
 const float TAU_VOLANTE_MS = 50.0f;
 
 // --- Pedais ---
