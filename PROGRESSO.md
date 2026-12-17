@@ -358,3 +358,79 @@ Não registrados nesta semana.
 - Identificar possíveis falhas e realizar os ajustes necessários.
 
 
+# Semana 12 — 02/12/2026 a 08/12/2026:
+
+## Planejado:
+- Simular situações semelhantes às da competição.
+- Identificar possíveis falhas durante o funcionamento do carrinho.
+- Realizar ajustes técnicos para melhorar o desempenho do veículo.
+
+## Concluído:
+- Realização de testes com o sistema de controle utilizando volante e pedais.
+- Utilização da transmissão de vídeo durante os testes, permitindo acompanhar as imagens captadas pelo celular instalado no carrinho.
+- Verificação do funcionamento conjunto dos sistemas de controle e transmissão de vídeo.
+
+## Não concluído:
+- Continuação dos testes e ajustes para a preparação final do carrinho.
+
+## Problemas ou impedimentos:
+- Não foram registrados problemas específicos que impedissem a realização dos testes.
+
+## Decisões técnicas da semana:
+- Manter a utilização conjunta do volante, dos pedais e da transmissão de vídeo durante os testes.
+- Continuar verificando o funcionamento dos sistemas integrados.
+
+## Testes realizados:
+| Teste | Resultado |
+|---|---|
+| Controle do carrinho utilizando volante e pedais | Sistema testado durante a condução. |
+| Transmissão de vídeo durante os testes de controle | Imagens transmitidas e utilizadas para acompanhar o percurso do carrinho. |
+
+## Próximas ações:
+- Continuar os testes de funcionamento.
+- Realizar os ajustes finais necessários.
+- Preparar o carrinho para a etapa de homologação e competição.
+
+
+# Semana 13 — 09/12/2026 a 15/12/2026:
+
+## Planejado:
+- Realizar a preparação final do carrinho para a homologação.
+- Verificar o funcionamento de todos os sistemas.
+- Identificar e corrigir possíveis falhas antes da competição.
+
+## Concluído:
+- Finalização da montagem e integração dos sistemas do carrinho.
+- Realização de testes gerais de funcionamento.
+- Correção de problemas nas ligações elétricas.
+- Resolução de dificuldades na conexão do volante com o sistema de comunicação pela rede.
+- Correção de problemas relacionados à transmissão de vídeo.
+
+## Não concluído:
+- Não foram registradas pendências que impedissem o funcionamento do carrinho até o final desta etapa.
+
+## Problemas ou impedimentos:
+- Foram identificadas falhas em algumas ligações elétricas.
+- Ocorreram dificuldades para estabelecer a conexão entre o volante e o sistema de comunicação pela rede.
+- Também foram encontrados problemas no funcionamento da transmissão de vídeo.
+
+## Decisões técnicas da semana:
+- Revisar as ligações elétricas e realizar as correções necessárias.
+- Verificar a comunicação entre o volante, o computador e o ESP32.
+- Realizar ajustes no sistema de transmissão de vídeo até alcançar o funcionamento esperado.
+
+## Testes realizados:
+| Teste | Resultado |
+|---|---|
+| Verificação das ligações elétricas | Problemas identificados e corrigidos. |
+| Conexão do volante com o sistema de comunicação | Dificuldades resolvidas após ajustes. |
+| Sistema de transmissão de vídeo | Problemas corrigidos e transmissão restabelecida. |
+| Teste geral do carrinho | Sistemas funcionando corretamente após as correções. |
+
+## Próximas ações:
+- Realizar a preparação final para a competição.
+- Verificar novamente o funcionamento dos sistemas.
+- Participar da etapa de homologação e da competição.
+
+
+
