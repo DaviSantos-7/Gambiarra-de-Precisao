@@ -55,7 +55,7 @@ O funcionamento geral do sistema ocorre da
 - `materiais.md`: lista de materiais utilizados.
 - `testes.md`: procedimentos e resultados dos testes.
 
-## 4. Integração dos sistemas
+## 4. Integração dos Sistemas
 
 A integração dos subsistemas permite que o carrinho funcione de maneira coordenada. O sistema de controle envia os comandos, o ESP32 realiza o processamento, a ponte H aciona os motores e o celular fornece as imagens do percurso.
 
