@@ -93,6 +93,22 @@ O veículo utiliza uma arquitetura de tração baseada em dois motores CC com ac
 
 ---
 
+### Sistema de controle e comunicação
+
+O sistema de pilotagem utiliza um volante e pedais conectados
+ao computador por meio de Bluetooth. O computador recebe os
+comandos realizados pelo piloto e os transmite ao ESP32 por
+meio da rede Wi-Fi disponibilizada pela escola.
+
+O ESP32, conectado à mesma rede Wi-Fi, recebe e processa os
+comandos enviados pelo computador. Em seguida, controla o
+acionamento dos motores por meio do módulo ponte H L298N,
+permitindo a movimentação do veículo.
+
+Além disso, o carrinho possui um celular embarcado, utilizado
+como câmera para transmitir imagens durante a pilotagem,
+auxiliando o piloto na visualização do percurso.
+
 ## 4. Estado atual do desenvolvimento
 
 Atualizar esta seção ao longo do projeto.
