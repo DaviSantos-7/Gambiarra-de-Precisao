@@ -136,20 +136,6 @@ O carrinho encontra-se com sua montagem e integração praticamente finalizadas.
 - Participação na Competição de Carrinhos do Projeto Integrador;
 - Registro dos resultados e das observações após a competição.
 
-
-### Em desenvolvimento:
-
-- Atividades em andamento:
-
-### Pendências principais:
-
-- Finalizar a integração dos componentes mecânicos e eletrônicos do veículo;
-- Ajustar o controle dos motores e a resposta aos comandos do volante;
-- Realizar e aprimorar os testes de deslocamento e dirigibilidade;
-- Finalizar a integração e os testes da câmera embarcada;
-- Validar a comunicação entre o veículo e o sistema da organização;
-- Realizar testes integrados para identificar e corrigir falhas;
-- Registrar os resultados dos testes e atualizar a documentação técnica.
 ---
 
 ## 5. Planejamento e acompanhamento:
@@ -174,14 +160,6 @@ A documentação técnica do projeto está organizada na pasta `docs/`, reunindo
 - [Registros de testes](docs/testes.md)
 
 O repositório também contém os códigos utilizados no desenvolvimento do carrinho, disponíveis na pasta `src/`.
-
-
-- Arquitetura geral: ____________________
-- Projeto mecânico: ____________________
-- Diagrama elétrico:(https://u.easyeda.com/join?type=project&key=e7620001347fd4d8e738d9c9beec880d&inviter=182e9372f1b24b3597dec516159d0122)
-- Documentação do software: ____________________
-- Lista de materiais: ____________________
-- Registros de testes: ____________________
 
 ---
 
