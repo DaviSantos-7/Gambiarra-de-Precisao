@@ -50,10 +50,18 @@ Os testes permitem observar o funcionamento dos componentes e identificar ajuste
 
 A validação completa do sistema depende da continuidade dos testes de tração, direção, comunicação e dirigibilidade.
 
-## 6. Próximas etapas:
+## 6. Controle do carrinho via MQTT:
 
-- Continuar os testes de movimentação e dirigibilidade do carrinho.
-- Verificar a resposta dos sistemas de tração e direção aos comandos enviados pelo celular.
-- Identificar e corrigir possíveis falhas de funcionamento.
-- Avaliar a estabilidade da comunicação Bluetooth durante a movimentação.
-- Atualizar a documentação conforme os novos testes e ajustes realizados.
+Após os testes individuais dos motores e do sistema de direção, foi desenvolvido um código para integrar os sistemas de tração e direção por meio da comunicação MQTT. Nessa etapa, o ESP32 recebe os comandos enviados pelo sistema de controle, interpreta os valores do volante, acelerador e realiza o acionamento dos motores de acordo com as informações recebidas.
+
+A comunicação é realizada por meio da rede Wi-Fi, utilizando as bibliotecas WiFi.h, PubSubClient.h e ArduinoJson.h. O ESP32 conecta-se ao broker MQTT e recebe as mensagens publicadas no tópico dados_volante, contendo informações como o identificador do veículo (car_id), a posição do volante, do acelerador.
+
+O controle da tração é realizado por meio da ponte H L298N, utilizando os pinos GPIO 21, 22 e 23 do ESP32 para controlar o motor traseiro. O sistema permite controlar o movimento para frente e para trás, variar a velocidade de acordo com a posição do acelerador e realizar a frenagem do veículo.
+
+Já o sistema de direção utiliza os pinos GPIO 25, 26 e 27, responsáveis pelo acionamento do motor dianteiro. O programa interpreta os valores recebidos do volante para determinar o sentido da direção, permitindo movimentos para a esquerda e para a direita. Também foram implementados ajustes de sensibilidade, zona morta e suavização dos comandos, buscando melhorar a resposta do veículo durante a condução.
+
+Outro recurso implementado foi o controle da velocidade dos motores por meio de sinais PWM. Na tração, a intensidade do acionamento varia conforme o comando do acelerador, enquanto a direção utiliza um valor de PWM configurado para manter a força de acionamento. O programa também possui uma lógica de controle para evitar a inversão imediata entre os movimentos de avanço e ré.
+
+Além do recebimento dos comandos, o código possui um sistema de telemetria que envia informações de funcionamento para o sistema de visualização. Esses dados incluem os valores recebidos do volante, acelerador e freio, o estado da direção, os valores de PWM dos motores e a intensidade do sinal Wi-Fi. As informações são publicadas em tópicos MQTT específicos do veículo.
+
+Também foi implementado um mecanismo de segurança que interrompe o acionamento dos motores quando ocorre a desconexão da comunicação MQTT ou da rede Wi-Fi. Dessa forma, o sistema reúne os principais comandos de movimentação e permite acompanhar informações do funcionamento do veículo durante os testes.
