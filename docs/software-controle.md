@@ -65,3 +65,11 @@ Outro recurso implementado foi o controle da velocidade dos motores por meio de 
 Além do recebimento dos comandos, o código possui um sistema de telemetria que envia informações de funcionamento para o sistema de visualização. Esses dados incluem os valores recebidos do volante, acelerador e freio, o estado da direção, os valores de PWM dos motores e a intensidade do sinal Wi-Fi. As informações são publicadas em tópicos MQTT específicos do veículo.
 
 Também foi implementado um mecanismo de segurança que interrompe o acionamento dos motores quando ocorre a desconexão da comunicação MQTT ou da rede Wi-Fi. Dessa forma, o sistema reúne os principais comandos de movimentação e permite acompanhar informações do funcionamento do veículo durante os testes.
+
+## 7.  Testes e validação:
+
+Após a implementação do controle via MQTT, foram realizados testes de movimentação para avaliar a integração entre os sistemas de direção, tração e comunicação. Durante essa etapa, foram identificadas necessidades de ajustes na sensibilidade do volante, na resposta do acelerador e na intensidade do acionamento dos motores.
+
+Os testes também envolveram a verificação do funcionamento da direção nos dois sentidos, a resposta do veículo aos comandos de aceleração e frenagem e a estabilidade da comunicação entre o sistema de controle e o ESP32.
+
+Essas verificações permitem identificar falhas mecânicas e eletrônicas, realizar ajustes na programação e aprimorar a dirigibilidade do carrinho.
