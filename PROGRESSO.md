@@ -294,8 +294,67 @@ Não registrados nesta semana.
 - Dar continuidade aos testes de controle e movimentação.
 
 
+# Semana 10 — 18/11/2026 a 24/11/2026:
+
+## Planejado:
+- Instalar e validar o sistema visual utilizado pelo piloto.
+- Adaptar o suporte para fixação do celular no carrinho.
+- Testar a transmissão de vídeo durante o funcionamento do veículo.
+
+## Concluído:
+- Adaptação e instalação do suporte para fixação do celular no carrinho.
+- Realização de testes de transmissão de vídeo.
+- Verificação da qualidade das imagens transmitidas, que apresentaram boa visualização.
+
+## Não concluído:
+- Não foram registradas pendências relacionadas ao funcionamento da transmissão de vídeo nesta semana.
+
+## Problemas ou impedimentos:
+- Não foram identificados problemas relevantes durante os testes de transmissão.
+
+## Decisões técnicas da semana:
+- Utilização de um celular instalado no carrinho como sistema de transmissão de imagens para auxiliar o piloto durante a condução.
+
+## Testes realizados:
+| Teste | Resultado |
+|---|---|
+| Transmissão de vídeo pelo celular instalado no carrinho | Transmissão realizada com sucesso, apresentando boa visualização das imagens. |
+
+## Próximas ações:
+- Continuar a integração dos sistemas do carrinho.
+- Realizar testes com o sistema visual em conjunto com o controle.
+- Verificar o funcionamento geral do veículo.
 
   
+# Semana 11 — 25/11/2026 a 01/12/2026:
 
+## Planejado:
+- Integrar os diferentes sistemas do carrinho.
+- Estabelecer a comunicação entre o computador e o ESP32.
+- Verificar o funcionamento conjunto dos sistemas antes dos próximos testes.
+
+## Concluído:
+- Integração do volante e dos pedais ao computador por meio de conexão Bluetooth.
+- Estabelecimento da comunicação entre o computador e o ESP32 utilizando a rede Wi-Fi da instituição.
+- Realização da integração inicial entre o sistema de direção e o controle eletrônico do carrinho.
+
+## Não concluído:
+- Continuação dos testes para verificar o funcionamento conjunto de todos os sistemas.
+
+## Problemas ou impedimentos:
+- Não foram registrados problemas que impedissem a realização da integração nesta semana.
+
+## Decisões técnicas da semana:
+- Utilização do Bluetooth para conectar o volante e os pedais ao computador.
+- Utilização da rede Wi-Fi da instituição para permitir a comunicação entre o computador e o ESP32.
+
+## Testes realizados:
+- Teste de conexão do volante e dos pedais com o computador.
+- Teste de comunicação entre o computador e o ESP32 pela rede Wi-Fi.
+
+## Próximas ações:
+- Realizar testes com todos os sistemas funcionando em conjunto.
+- Verificar a resposta do carrinho aos comandos enviados pelo volante e pelos pedais.
+- Identificar possíveis falhas e realizar os ajustes necessários.
 
 
