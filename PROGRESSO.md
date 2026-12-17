@@ -161,12 +161,141 @@ Não registrados nesta semana.
 ## Problemas ou impedimentos:
 - Registrar os problemas encontrados e seus impactos no desenvolvimento.
 
+
+# Semana 6 — 21/10/2026 a 27/10/2026:
+
+## Planejado:
+- Utilizar os resultados da avaliação e dos testes anteriores para identificar possíveis falhas.
+- Corrigir problemas no funcionamento do carrinho.
+- Realizar ajustes para melhorar a estabilidade e o desempenho do veículo.
+
+## Concluído:
+- Identificação de ligações elétricas incorretas que estavam causando falhas no funcionamento do carrinho.
+- Correção das conexões que faziam o veículo parar em algumas situações, principalmente após impactos.
+- Revisão das ligações elétricas para melhorar a estabilidade do sistema.
+
+## Não concluído:
+- Não foram registradas atividades pendentes relacionadas às correções realizadas nesta semana.
+
+## Problemas ou impedimentos:
+- Algumas ligações elétricas incorretas estavam provocando interrupções no funcionamento do carrinho, fazendo com que ele parasse em determinadas situações, principalmente quando sofria impactos.
+
 ## Decisões técnicas da semana:
-- Registrar as decisões técnicas tomadas durante os testes e a preparação para a avaliação.
+- Revisar e corrigir as conexões elétricas para evitar interrupções no funcionamento do veículo.
+- Realizar novos testes após os ajustes para verificar se o problema havia sido resolvido.
 
 ## Testes realizados:
 
+| Teste | Resultado |
+|---|---|
+| Testes de funcionamento após a correção das ligações elétricas | O carrinho voltou a funcionar normalmente após os ajustes. |
+
 ## Próximas ações:
-- Resolver as pendências identificadas.
-- Continuar os testes de funcionamento e dirigibilidade.
-- Atualizar o registro de progresso conforme a evolução do projeto.
+- Continuar a integração dos sistemas do carrinho.
+- Realizar novos testes de movimentação e funcionamento.
+- Verificar possíveis falhas durante o uso do veículo.
+- Atualizar a documentação conforme o desenvolvimento do projeto.
+
+
+# Semana 7 — 28/10/2026 a 03/11/2026:
+
+## Planejado:
+- Integrar os sistemas do carrinho.
+- Verificar o funcionamento dos componentes antes dos testes de movimentação.
+- Identificar possíveis falhas na montagem e na programação.
+
+## Concluído:
+- Realização de testes para verificar o funcionamento geral do carrinho.
+- Verificação das ligações elétricas para identificar possíveis conexões incorretas.
+- Revisão dos códigos utilizados no controle do veículo, buscando identificar possíveis erros e realizar correções.
+
+## Não concluído:
+- Não foram registradas atividades pendentes específicas nesta semana.
+
+## Problemas ou impedimentos:
+- Necessidade de verificar possíveis falhas nas conexões elétricas e na programação durante os testes.
+
+## Decisões técnicas da semana:
+- Manter a realização de testes e revisões para garantir o funcionamento adequado dos sistemas.
+- Corrigir possíveis erros identificados nas ligações e nos códigos.
+
+## Testes realizados:
+- Testes gerais de funcionamento do carrinho.
+- Verificação das conexões elétricas e da programação.
+
+## Próximas ações:
+- Continuar os testes de movimentação e controle.
+- Verificar a resposta do carrinho aos comandos.
+- Preparar o veículo para a avaliação seguinte.
+
+
+# Semana 8 — 04/11/2026 a 10/11/2026:
+
+## Planejado:
+- Continuar a integração prática dos sistemas do carrinho.
+- Realizar testes de movimentação e verificar o funcionamento geral do veículo.
+- Preparar o projeto para a avaliação prevista para 10/11/2026.
+
+## Concluído:
+- Acompanhamento do funcionamento geral do carrinho.
+- Verificação das condições dos sistemas já desenvolvidos.
+- Manutenção do projeto em funcionamento, sem identificação de problemas relevantes naquele momento.
+
+## Não concluído:
+- Não houve grandes avanços práticos durante esta semana, devido à menor disponibilidade da equipe para trabalhar no projeto.
+
+## Problemas ou impedimentos:
+- A proximidade do ENEM fez com que a equipe direcionasse parte de sua atenção aos estudos, reduzindo o tempo disponível para as atividades práticas do projeto.
+- Como o carrinho já estava relativamente adiantado em relação aos demais grupos, não foram necessárias grandes intervenções naquele período.
+
+## Decisões técnicas da semana:
+- Manter a configuração já desenvolvida, considerando que o carrinho estava apresentando um funcionamento adequado.
+- Retomar as atividades práticas com maior intensidade após o ENEM.
+
+## Testes realizados:
+- Acompanhamento do funcionamento geral do carrinho.
+- Não foram registrados novos testes específicos nesta semana.
+
+## Próximas ações:
+- Retomar o desenvolvimento e os testes do carrinho.
+- Dar continuidade aos ajustes e melhorias no sistema de controle.
+- Avançar na preparação do veículo para as próximas etapas.
+
+
+# Semana 9 — 11/11/2026 a 17/11/2026:
+
+## Planejado:
+- Melhorar o controle do carrinho após os testes de movimentação.
+- Identificar possíveis problemas na resposta aos comandos, na estabilidade e na precisão.
+- Realizar ajustes necessários para melhorar o funcionamento do veículo.
+
+## Concluído:
+- Retomada das atividades práticas do projeto, seguindo o cronograma.
+- Realização de testes para acompanhar o funcionamento do carrinho.
+- Modificações na estrutura física do veículo para acomodar os componentes de forma mais organizada e adequada.
+
+## Não concluído:
+- Continuação dos ajustes e melhorias na estrutura e no sistema de controle do carrinho.
+
+## Problemas ou impedimentos:
+- Necessidade de adaptar a estrutura do carrinho para que todos os componentes pudessem ser acomodados corretamente.
+
+## Decisões técnicas da semana:
+- Realizar modificações na estrutura física para melhorar a distribuição e a acomodação dos componentes.
+- Continuar os testes para verificar o funcionamento dos sistemas após as alterações.
+
+## Testes realizados:
+- Testes de funcionamento geral do carrinho.
+- Verificação da acomodação dos componentes na estrutura do veículo.
+
+## Próximas ações:
+- Continuar as adaptações na estrutura do carrinho.
+- Avançar na integração dos componentes.
+- Dar continuidade aos testes de controle e movimentação.
+
+
+
+  
+
+
+
