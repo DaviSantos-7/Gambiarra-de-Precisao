@@ -4,20 +4,20 @@
 
 ## Equipe
 
-**Nome da equipe:** Gambiarra de Precisão
-**Veículo:** O Rei
-**Turma:** Mecatrônica - IFRN Parnamirim
+**Nome da equipe:** Gambiarra de Precisão - 
+**Veículo:** O Rei - 
+**Turma:** Mecatrônica - IFRN Parnamirim -
 **Professor / Orientador:** Breno Moura
 
 ### Integrantes e áreas de atuação:
 
 | Integrante    | Área principal | Responsabilidades                                             |
 | ------------- | -------------- | ------------------------------------------------------------- |
-| Davi Lucas    | Piloto         | Testes de dirigibilidade e operação               |
+| Davi Lucas    | Piloto         | Testes de dirigibilidade, operação e condução em pista        |
 | José Douglas  | Mecânica       | Chassi, direção, transmissão e montagem física                |
 | Lucas Gabriel | Projetista     | Arquitetura, desenhos, organização da documentação            |
 | Maria Vitória | Eletricista    | Alimentação, drivers, motores, diagramas elétricos e conexões |
-| Lilian Anny   | Programadora   | Código do ESP32, controle PWM soft-start e telemetria UDP     |
+| Lilian Anny   | Programadora   | Código do ESP32, controle via MQTT e ajuste de sensibilidade nos testes     |
 
 ---
 
@@ -202,29 +202,24 @@ Além disso, o celular instalado no carrinho realiza a transmissão de vídeo pa
 
 ### Comandos:
 
-- Protocolo: UDP unicast
-- Porta: 5000
-- Formato: JSON em UTF-8
-- Frequência nominal: 60 Hz
+- Protocolo: MQTT sobre TCP (Wi-Fi: projetoIntegrador)
+- Porta: 192.168.0.101:1883
+- Tópico assinado: dados_volante (filtrado por car_id = 9)
+- Frequência do loop de controle: 100 Hz (sem timeout por ausência de mensagem; para na queda de Wi-Fi/MQTT)
 
-Formato esperado:
-
+Formato esperado no código atual:
 ```json
 {
-  "sequencia": 123,
-  "volante": 0,
-  "aceleracao": 0,
-  "habilitado": true
+  "car_id": 9,
+  "volante": 0.0,
+  "acelerador": 0.0,
+  "freio": 0.0
 }
 ```
 
 ### Telemetria:
 
-- Protocolo: MQTT 3.1.1 sobre TCP
-- Porta: 1883
-- Tópico previsto: `carrinhos/<equipe>/telemetria`
-
-Os campos definitivos de telemetria serão definidos pela equipe em conjunto com os professores.
+Campos enviados em status: car_id, volante, acelerador, freio, direcao, pwm_tracao, pwm_freio, pwm_direcao, timeout, rssi, uptime_s
 
 ---
 
