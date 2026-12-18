@@ -52,7 +52,7 @@ O funcionamento do carrinho ocorre pela integração dos subsistemas de controle
 - `mecanica.md`: estrutura, direção, montagem e arquivos técnicos (como `mecanica/chassi.pdf`);
 - `software-controle.md`: programação do ESP32, comunicação MQTT e lógica de funcionamento;
 - `registros.md`: galeria de registros visuais (imagens em `docs/imagens/`) com datas e observações dos testes.
-- 
+  
 ## 4. Integração dos sistemas:
 
 A integração dos subsistemas permite que o carrinho opere de forma coordenada: o controle envia os comandos, o ESP32 processa e publica o status, a ponte H ativa os motores e o celular, via **IP Webcam**, fornece as imagens do percurso. Essa integração foi validada gradualmente nos testes da equipe para preparar o veículo para a competição.
