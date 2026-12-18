@@ -13,7 +13,7 @@
 
 | Integrante    | Área principal | Responsabilidades                                             |
 | ------------- | -------------- | ------------------------------------------------------------- |
-| Davi Lucas    | Piloto         | Testes de dirigibilidade, calibração e operação               |
+| Davi Lucas    | Piloto         | Testes de dirigibilidade e operação               |
 | José Douglas  | Mecânica       | Chassi, direção, transmissão e montagem física                |
 | Lucas Gabriel | Projetista     | Arquitetura, desenhos, organização da documentação            |
 | Maria Vitória | Eletricista    | Alimentação, drivers, motores, diagramas elétricos e conexões |
