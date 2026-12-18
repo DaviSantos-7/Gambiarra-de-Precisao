@@ -1,65 +1,58 @@
-# Arquitetura geral:
+# Arquitetura Geral
 
-Documentação da arquitetura geral do veículo, seus principais subsistemas e interfaces
+Documentação da arquitetura geral do veículo **O Rei**, seus principais subsistemas e interfaces.
 
+## 1. Visão geral do projeto:
 
-## 1. Visão geral do Projeto:
-O projeto consiste no desenvolvimento de um carrinho controlado remotamente, utilizando a estrutura física de um carrinho de controle remoto como base.
-O sistema utiliza um microcontrolador ESP32, uma ponte H L298N, motores elétricos, baterias e uma câmera para captura e transmissão de imagens.
+O projeto consiste no desenvolvimento de um carrinho controlado remotamente, utilizando a estrutura física de um carrinho de controle remoto como base. O sistema emprega um microcontrolador **ESP32**, uma ponte H **L298N**, dois motores CC, baterias e um celular embarcado para captura e transmissão de imagens.
 
-O controle do carrinho será realizado por meio de um volante, que permitirá ao operador comandar os movimentos do veículo. A comunicação entre a interface de controle e o carrinho acontecerá utilizando o protocolo MQTT, permitindo o envio e recebimento de informações pela rede.
+O controle do veículo é realizado por meio de um volante e pedais, permitindo ao piloto comandar os movimentos do carrinho. A comunicação entre o sistema de controle e o ESP32 ocorre pela rede Wi-Fi (`projetoIntegrador`) utilizando o protocolo **MQTT** (`192.168.0.101:1883`), com filtro para o ID da equipe (`car_id = 9`), recebendo comandos em `dados_volante` e publicando telemetria e logs em `carro9/status` e `carro9/log`.
 
-A câmera será responsável por transmitir imagens do ambiente, possibilitando que o operador acompanhe visualmente o percurso do carrinho.
+A câmera embarcada, operando com o aplicativo **IP Webcam**, transmite imagens do ambiente para o computador/piloto, auxiliando na condução durante o percurso.
 
-## 2. Principais Subsistemas
+## 2. Principais subsistemas:
 
-### 2.1. Subsistema de Controle
-- **ESP32:** responsável pelo processamento dos comandos e pelo controle geral do carrinho.
-- **Volante e pedais:** utilizado como dispositivo de entrada para controlar a direção e a movimentação do veículo.
-- **Computador:** Recebe os comandos enviados pela interface de controle por meio da comunicação MQTT.
+### 2.1. Subsistema de controle
+- **ESP32:** controlador principal, responsável pelo processamento dos comandos (loop a 100 Hz), suavização/curva de PWM e acionamento dos motores.
+- **Volante e pedais:** dispositivos de entrada para controlar direção, aceleração e frenagem/ré.
+- **Computador:** recebe os comandos do piloto e publica/encaminha os dados pela rede MQTT para o ESP32.
 
-### 2.2. Subsistema de Comunicação
-- **Bluetooth:** utilizado para conectar o volante e os pedais ao computador.
+### 2.2. Subsistema de comunicação
+- **Bluetooth:** utilizado para conectar o volante e os pedais ao computador (quando aplicável na estação de controle).
+- **Wi-Fi:** conecta o ESP32 à rede `projetoIntegrador` para troca de mensagens com o broker MQTT.
+- **MQTT:** protocolo principal utilizado no firmware atual (`06_carrinho_mqtt_sensibilidade_5.0.ino`) para receber comandos (`dados_volante`) e enviar telemetria/logs (`carro9/status` e `carro9/log`).
 
-- **Wi-Fi:** utilizado para estabelecer a comunicação entre o computador e o ESP32.
+### 2.3. Subsistema de visão
+- **Celular embarcado:** instalado no carrinho para capturar imagens do percurso.
+- **Transmissão de vídeo:** realizada por meio do aplicativo **IP Webcam**, enviando o fluxo de vídeo para o computador para que o piloto acompanhe visualmente a pista (com ajuste de resolução/qualidade quando necessário para reduzir o *delay*).
 
-- **MQTT e UDP:** utilizados na comunicação do sistema, conforme a configuração dos programas desenvolvidos.
+### 2.4. Subsistema de potência
+- **Baterias:** responsáveis pelo fornecimento de energia ao sistema. 
+- **Ponte H L298N:** aciona os motores de tração (`IN1/IN2/ENA` nos pinos `21/22/23`) e de direção (`IN3/IN4/ENB` nos pinos `25/26/27`), controlando sentidos de rotação e freio ativo.
 
-### 2.3. Subsistema de Visão
-- **Celular embarcado:** instalado no carrinho para capturar e transmitir imagens.
-
-- **Transmissão de vídeo:** permite que o piloto acompanhe visualmente o percurso durante a condução.
-
-### 2.4. Subsistema de Potência
-- **Baterias de 3 V:** responsáveis pelo fornecimento de energia ao sistema.
-- **Ponte H L298N:** responsável pelo acionamento dos motores, permitindo controlar seus sentidos de rotação.
-
-### 2.5. Subsistema Mecânico
+### 2.5. Subsistema mecânico
 - **Chassi:** estrutura física reaproveitada de um carrinho de controle remoto.
-- **Motores elétricos:** responsáveis pela movimentação do veículo.
-- **Rodas:** permitem o deslocamento do carrinho.
-- **Suportes e fixações:** utilizados para acomodar os componentes eletrônicos e o celular.
+- **Motores elétricos:** dois motores CC responsáveis por tração e direção.
+- **Rodas:** garantem o deslocamento e as manobras do veículo.
+- **Suportes e fixações:** acomodam o ESP32, a ponte H, as baterias e o celular.
 
-## 3. Arquitetura de Funcionamento
+## 3. Arquitetura de funcionamento:
 
-O funcionamento do carrinho ocorre por meio da integração dos sistemas de controle, comunicação, potência e transmissão de vídeo.
+O funcionamento do carrinho ocorre pela integração dos subsistemas de controle, comunicação, potência e visão:
 
-O piloto realiza os comandos utilizando o volante e os pedais, que estão conectados ao computador via Bluetooth. Em seguida, o computador transmite os comandos ao ESP32 por meio da rede Wi-Fi.
+1. O piloto atua no volante e nos pedais (conectados ao computador, via Bluetooth quando aplicável).
+2. O computador envia os comandos em JSON via **MQTT** no tópico `dados_volante` (com `car_id = 9`).
+3. O ESP32 processa os comandos, aplica zonas mortas, suavização e limites de PWM (incluindo o teto atual de direção), e aciona a ponte H **L298N** para movimentar o veículo.
+4. Em paralelo, o ESP32 publica telemetria em `carro9/status` (a cada 200 ms) e mensagens em `carro9/log`, enquanto o celular embarcado transmite as imagens via **IP Webcam** para auxiliar o piloto.
+5. Em caso de queda de Wi-Fi ou desconexão MQTT, o firmware interrompe os motores por segurança.
 
-O ESP32 processa as informações recebidas e controla a ponte H L298N, que realiza o acionamento dos dois motores DC, permitindo a movimentação do veículo.
+**Documentos relacionados:**
+- `arquitetura-geral.md`: visão geral do veículo e subsistemas;
+- `eletronica.md`: detalhes de alimentação, drivers e conexões elétricas;
+- `mecanica.md`: estrutura, direção, montagem e arquivos técnicos (como `mecanica/chassi.pdf`);
+- `software-controle.md`: programação do ESP32, comunicação MQTT e lógica de funcionamento;
+- `registros.md`: galeria de registros visuais (imagens em `docs/imagens/`) com datas e observações dos testes.
+- 
+## 4. Integração dos sistemas:
 
-Paralelamente, o celular instalado no carrinho transmite imagens para o computador, auxiliando o piloto durante a condução.
-
-O funcionamento geral do sistema ocorre da
-- `software-controle.md`: programação e lógica de funcionamento.
-- `materiais.md`: lista de materiais utilizados.
-- `testes.md`: procedimentos e resultados dos testes.
-
-## 4. Integração dos Sistemas
-
-A integração dos subsistemas permite que o carrinho funcione de maneira coordenada. O sistema de controle envia os comandos, o ESP32 realiza o processamento, a ponte H aciona os motores e o celular fornece as imagens do percurso.
-
-Essa integração foi desenvolvida e verificada durante os testes realizados pela equipe, contribuindo para a preparação do veículo para a competição.
-
-
-
+A integração dos subsistemas permite que o carrinho opere de forma coordenada: o controle envia os comandos, o ESP32 processa e publica o status, a ponte H ativa os motores e o celular, via **IP Webcam**, fornece as imagens do percurso. Essa integração foi validada gradualmente nos testes da equipe para preparar o veículo para a competição.
