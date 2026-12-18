@@ -66,6 +66,8 @@ Além do recebimento dos comandos, o código possui um sistema de telemetria que
 
 Também foi implementado um mecanismo de segurança que interrompe o acionamento dos motores quando ocorre a desconexão da comunicação MQTT ou da rede Wi-Fi. Dessa forma, o sistema reúne os principais comandos de movimentação e permite acompanhar informações do funcionamento do veículo durante os testes.
 
+**Arquivo:** `06_carrinho_mqtt_sensibilidade_5.0.ino`
+
 ## 7.  Testes e validação:
 
 Após a implementação do controle via MQTT, foram realizados testes de movimentação para avaliar a integração entre os sistemas de direção, tração e comunicação. Durante essa etapa, foram identificadas necessidades de ajustes na sensibilidade do volante, na resposta do acelerador e na intensidade do acionamento dos motores.
